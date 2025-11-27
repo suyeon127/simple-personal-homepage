@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+    <head>
+        <meta charset="utf-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1"/>
+        <title>정수연을 소개합니다! Introducing myself</title>
+        <link rel="stylesheet" href="grid.css"/>
+        <link rel="stylesheet" href="main.css"/>
+        <style>
+            :root{ --brand:#0ea539 }
+            body{font-family:system-ui,-apple-system,"Noto Sans KR",Apple SD Gothic Neo,Segoe UI,Roboto; background:#fafafa; color:#1f2937}
+            .container{max-width:1080px;margin:0 auto;padding:20px}
+            .hero{position:relative;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.12);min-height:320px}
+            .hero::before{content:"";position:absolute;inset:0;background:url('./헤더.jpg') center/cover no-repeat}
+            .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.550))}
+            .hero-inner{position:relative;z-index:2;color:#fff;padding:28px}
+            .nav{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+            .nav a{background:rgba(255,255,255,.18);color:#fff;padding:8px 14px;border-radius:999px;text-decoration:none}
+            .nav a:hover{background:rgba(255,255,255,.28)}
+            .badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+            .badge{background:#111827;color:#e5e7eb;border-radius:999px;padding:4px 10px;font-size:12px}
+            .split{display:grid;grid-template-columns:280px 1fr;gap:18px;margin:22px 0}
+            @media (max-width:800px){.split{grid-template-columns:1fr}}
+            .profile{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:14px}
+            .profile img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px}
+            .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+            .card{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:16px}
+            .card h3{margin:0 0 6px}
+            .btn{display:inline-block;background:var(--brand);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+            .btn:hover{filter:brightness(1.05)}
+            footer{margin-top:26px;padding-top:18px;border-top:1px solid #e5e7eb;color:#6b7280;text-align:center}
+            
+
+        </style>
+    </head>
+    <body>
+        <header class="container hero">
+            <div class="hero-inner">
+                <h1 style="margin:0 0 6px">20223523 정수연을 소개합니다!</h1>
+                <div class="badges">
+                    <span class="badge">AI , Web, data</span>
+                    <span class="badge">성실, 책임</span>
+                    <span class="badge">프로젝트 중심 학습</span>
+                </div>
+                <p style="margin:10px 0 0; line-height:1.6">
+                    알바도 성실히 하고, 학교생활도 꾸준히 해나가는 학생입니다. 웹 프로그래밍 경험은 처음이지만 즐겁게 공부하고 있습니다.<br/>
+                    관심 있는 웹프로그래밍, 머신러닝 수업을 듣고 프로젝트를 진행합니다. 지금은 오픈소스 프로젝트를 시작했고, YOLO를 기반으로 한 비전 프로젝트를 진행중에 있습니다.<br/>
+                    평일에는 주로 학교를 다니고, 주말에는 알바를 하거나 자기계발을 합니다.<br/>
+                    AI분야에 관심이 있어 숭실대에 들어왔고, 데이터 분석에 큰 흥미가 있습니다.<br/>
+                    작은 성취를 이루는 것을 좋아하고, 여행 다니는 것을 굉장히 좋아합니다.<br/>
+                    주로 여행을 다니면서 블로그를 쓰고 있습니다!.<br/>
+                    
+                </p>
+                <nav class="nav">
+                    <a href="index.html">Home</a>
+                    <a href="alba.html" target="_blank">까페 알바</a>
+                    <a href="travel.html" target="_blank">다양한 나라로의 여행</a>
+                    <a href="growth.html" target="_blank">자기계발</a>
+                </nav>
+            </div>
+        </header> 
+        <main class="container">
+            <section class="split">
+                <aside class="profile">
+                    <img src="./프로필.jpg" alt="프로필 사진"/>
+                </aside>
+            <section class="profile" style="line-height:1.75">
+                <h2 style="margin-top:0">개인 소개</h2>
+                <p> 20223523 정수연입니다. AI와 데이터 분석 후 모델링하는 과정에 흥미를 갖고 있습니다. 들었던 강의 중에서는 데이터사이언스 과목이 가장 재밌었습니다. 개발을 중심으로 하는 업무보다는 IT업무와 다른 분야의 업무가 융합된 직무를 생각하고 있습니다. 현재 어리회라는 중앙교육봉사동아리와 춤 동아리인 블리스에서도 활동하고 있습니다! 웹 프로그래밍은 처음이고 작은 규모의 앱 개발 프로젝트를 진행한 적 있습니다. 아래 Featured Work에는 현재 집중 중인 <strong>알바 경험</strong>, <strong>여행 기록</strong>, <strong>자기계발</strong>을 담았습니다.</p>
+                <p> 이메일: <a href="mailto:kjrjjw123@naver.com">kjrjjw123@naver.com</a>  거주지 : 인천</p>  
+            </section>
+            </section>
+
+            <section>
+                <h2>Featured Works</h2>
+                <div class="card-grid">
+                    <article class="card">
+                        <h3>🧑‍💼 아르바이트</h3>
+                        <p>23살부터 카페 (공차, 빽다방, 메가커피, 컴포즈) 아르바이트를 해왔습니다</p>
+                        <a class="btn" href="alba.html" target="_blank">알바 페이지 열기</a>
+                        <div style="margin-top:10px;border-radius:10px;overflow:hidden">
+                            <a href="alba.html" target="-blank"><img src="./알바.jpg" alt="알바 썸네일" style="width:100%;height:170px;object-fit:cover"/></a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <h3>🌏 여행</h3>
+                        <p>평소 가족들과 여행을 자주 가며 주로 방학 때 해외여행을 다닙니다.</p>
+                        <a class="btn" href="travel.html" target="_blank">여행 페이지 열기</a>
+                        <div style="margin-top:10px;border-radius:10px;overflow:hidden">
+                            <a href="travel.html" target="_blank"><img src="./여행1.jpg" alt="여행 썸네일" style="width:100%;height:170px;object-fit:cover"/></a>
+                        </div>
+                    </article>
+                    <article class="card">
+                    <h3>📚 자기계발</h3>
+                    <p>깃허브, 블로그, 과제 등 경험을 정리합니다.</p>
+                    <a class="btn" href="growth.html" target="_blank">자기계발 페이지 열기</a>
+                    <div style="margin-top:10px;border-radius:10px;overflow:hidden"></div>
+                    <a href="growth.html" target="_blank"><img src="./자기계발1.jpg" alt="자기계발 썸네일" style="width:100%;height:170px;object-fit:cover"/></a>
+
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer> 2025 Suyeon Jung  Contact : <a href="mailto:aa01099090437@gmail.com">aa01099090437@gmail.com</a></footer>
+    </body>
+</html>

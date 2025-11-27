@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+    <head>
+        <meta charset="utf-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1"/>
+        <title>여행 | Featured Work</title>
+            <link rel="stylesheet" href="grid.css"/>
+            <link rel="stylesheet" href="main.css"/>
+            <style>
+                body{font-family:system-ui, -apple-system,"Noto Sans KR",Apple SD Gothic Neo,Segoe UI,Roboto} 
+                .container{max-width:1080px;margin:0 auto;padding:20px}
+                .hero{padding:14px 0}
+                .section{margin:18px 0}
+                .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+                .gallery img{width:100%;height:220px;object-fit:cover;border-radius:12px}
+                .card{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:16px}
+                .nav a{margin-right:8px}
+
+                .nav-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+                .nav-card{background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:12px;text-align:center;transition:.2s;display:flex;align-items:center;justify-content:center}
+                .nav-grid:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.08)}
+                .nav-card a{display:block;width:100%;height:100%;}
+;            
+                .hero.bg{position:relative;border-radius:14px;overflow:hidden}
+                .hero.bg::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.04),rgba(0,0,0,.02))}
+                .hero.bg>*{position:relative}
+            
+                </style>
+                </head>
+                <body>
+                    <header class="container hero bg">
+                        <h1 style="margin-bottom:8px">🌏 여행</h1>
+                        <nav class="nav-grid"> 
+                        <div class="nav-card"><a href="index.html">Home</a></div>
+                        <div class="nav-card"><a href="travel.html" target="_blank">여행</a></div>
+                        <div class="nav-card"><a href="growth.html" target="_blank">자기계발</a></div>
+                    </nav>
+                </header>
+
+                    </header>
+
+                    <main class="container">
+                        <section class="section card">
+                            <h2>후쿠오카</h2>
+                            <p>가까운 거리와 편한 동선이 장점이고, 텐진과 하카타 지역을 중심으로 <strong>요나가와 운하, 온천, 스시/규카츠</strong>를 즐기며 가성비 좋은 식사 루트가 있습니다.</p>
+                            <div class="gallery">
+                            <img src="./후쿠오카1.jpg" alt="후쿠오카 비행기 좌석"/>
+                            <img src="./후쿠오카2.jpg" alt="후쿠오카 스시 식사"/>
+                            </div>
+                            </section>
+
+                            <section class="section card">
+                            <h2>오키나와</h2>
+                            <p>잔잔한 바다와 한적한 드라이브 코스가 매력적이고 북부 해안에서 <strong>스노쿨링과 비치 산책</strong>을 즐기고 스테이크/규카츠를 먹고 왔습니다.</p>
+                            <div class="gallery">
+                            <img src="./오키나와1.jpg" alt="오키나와 해변 산책"/>
+                            <img src="./오키나와2.jpg" alt="오키나와 규카츠 정식"/>
+                            </div>
+                            </section>
+
+                            <section class="section card">
+                            <h2>스페인 (바르셀로나)</h2>
+                            <p>가우디의 도시답게 <strong>사그라다 파밀리아</strong>의 압도적인 공간감이 인상적이었습니다. 골목 카페와 보케리아 시장까지, 예술과 생활이 공존하는 것을 보았습니다.</p>
+                            <div class="gallery">
+                            <img src="./스페인1.jpg" alt="사그라다 파밀리아 내부"/>
+                            <img src="./스페인2.jpg" alt="사그라다 파밀리아 외관"/>
+                            </div>
+                            </section>
+                            </main>
+
+                            <footer class="container" style="margin-top:18px;border-top:1px solid #e5e7eb;padding:12px 0;color:#6b7280">문의: <a href="mailto:kjrjjw123@naver.com">kjrjjw123@naver.com</a></footer>
+                            </body>
+                            </html>
